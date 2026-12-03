@@ -5,6 +5,7 @@ void printSeats(int coach_no, string seat_status[3][8][4]);
 void coachesMenu(string seat_status[3][8][4], int* coach_no, int* seats_c1, int* seats_c2, int* seats_c3);
 void seatBook(string seat_status[3][8][4], int* coach_no, int* seats_c1, int* seats_c2, int* seats_c3);
 
+// main entry Point
 int main() {
     string seat_status[3][8][4];
     int seat_no, coach_no = 0, row, col, seats_c1 = 32, seats_c2 = 32, seats_c3 = 32;

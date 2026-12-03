@@ -10,7 +10,7 @@ It’s designed to help new C++ learners understand and practice important progr
 
 ## 🔑 Key Features
 
-- 📦 **Three Train Coaches**: Each coach contains 8 rows and 4 seats per row (total 32 seats).
+- 📦 **Three Train Coaches**: Each coach contains 8 rows and 4 seats per row (total 32 seats). It can be extended in similar way.
 - 🪑 **Seat Status Display**: Shows real-time seat status — `V` for Vacant, `B` for Booked, and `NA` for Not Available.
 - 🔄 **Coach Navigation**: Move between coaches to find available seats.
 - ✅ **Seat Booking**: Book seats by entering seat numbers. Already booked or unavailable seats are prevented.
